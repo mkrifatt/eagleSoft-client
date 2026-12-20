@@ -30,15 +30,15 @@ const Slider = () => {
           items: 1
         }
       };
-      
+
     return (
         <div className='slider-container  pb-5 pt-5'>
         <Container>
             <div className="mb-5">
-                <h3 className='text-center section-title'> Here are some of our works </h3>
+                <h3 className='text-center section-title'> Examples of service areas </h3>
             </div>
-            
-            <Carousel responsive={responsive} infinite={true} autoPlay={true} autoPlaySpeed={5000}
+
+            <Carousel responsive={responsive} infinite={true} autoPlay={false} autoPlaySpeed={5000}
                 keyBoardControl={true}  dotListClass="custom-dot-list-style" showDots={true}>
                 {
                     allCarousel.map((carousel,index)=>{
@@ -49,7 +49,7 @@ const Slider = () => {
                         )
                     })
                 }
-            </Carousel>;
+            </Carousel>
         </Container>
     </div>
     );

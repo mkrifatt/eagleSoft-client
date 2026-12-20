@@ -10,8 +10,8 @@ const HomeBanner = () => {
                 <Col md={6} className="mt-4 d-flex justify-content-center">
                     <div>
                     <h1 className="section-title">Web and mobile app development</h1>
-                    <p  className="text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan lacus vel facilisis.</p>
-                    <Button variant='danger' className="btn-brand">Explore</Button>
+                    <p  className="text-muted">Browse example IT services and try the complete booking flow. No account, payment or personal details required.</p>
+                    <Button href="#services" variant='danger' className="btn-brand">Explore services</Button>
                     </div>
                 </Col>
                 <Col md={5} className="offset-md-1 mt-4">
